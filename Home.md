@@ -7,7 +7,7 @@ Welcome to the build wiki!
 * Declarative metadata attribute driven initialization
 * Lazy type resolution and initialization
 * Circular references detection
-* Singleton initialzation
+* Singleton initialization
 * Automated and manual type registration
 * Type aliases
 * External assembly types
