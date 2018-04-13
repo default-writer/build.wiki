@@ -22,19 +22,27 @@ Constructor injection uses type resolution to resolve devendencies
 
 ### Simple load of type registered as default interface implementation from the external assembly
 
-`    [Dependency(typeof(IA))]`
-    `public class A1: IA`
-    `{`
-    `}`
+`
+[Dependency(typeof(IA))]
+public class A1: IA
+{
+}
+`
 
-`            //Lib1 depends on Api and Build type resolution`
-            `Assembly lib1 = Assembly.LoadFrom("Lib1.dll");`
+`
+//building external types
 
-            `Container container = new Container();`
-            `container.RegisterAssemblyTypes(lib1);`
+//Lib1 depends on Api and Build type resolution
+Assembly lib1 = Assembly.LoadFrom("Lib1.dll");
+Assembly lib2 = Assembly.LoadFrom("Lib2.dll");
 
-            `// Loads A1 type registered as an interface IA default implementation`
-            `IA a = container.CreateInstance<IA>();`
+Container container = new Container();
+container.RegisterAssemblyTypes(lib1);
+container.RegisterAssemblyTypes(lib2);
+
+// Loads A1 type registered as an interface IA default implementation
+IA a = container.CreateInstance<IA>();
+`
 
 [Dependency injection in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection?view=aspnetcore-2.1)
 
