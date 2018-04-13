@@ -20,11 +20,10 @@ Constructor injection uses type resolution to resolve devendencies
 
 ## Examples
 
-***
 #### Simple load of type registered as default interface implementation from the external assembly
+
 [Load type using interface binding](https://github.com/hack2root/build/blob/master/Examples/AssemblyLoader/Program.cs)
 
-***
 ### Load simple types (not attributes specified)
 
 Usage:
