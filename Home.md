@@ -18,6 +18,24 @@ Build can use declarative approach to define dependencies between types and thei
 
 Constructor injection uses type resolution to resolve devendencies
 
+## Examples
+
+### Simple load of type registered as default interface implementation from the external assembly
+
+`    [Dependency(typeof(IA))]`
+    `public class A1: IA`
+    `{`
+    `}`
+
+`            //Lib1 depends on Api and Build type resolution`
+            `Assembly lib1 = Assembly.LoadFrom("Lib1.dll");`
+
+            `Container container = new Container();`
+            `container.RegisterAssemblyTypes(lib1);`
+
+            `// Loads A1 type registered as an interface IA default implementation`
+            `IA a = container.CreateInstance<IA>();`
+
 [Dependency injection in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection?view=aspnetcore-2.1)
 
 [Inversion of Control Containers and the Dependency Injection pattern](https://www.martinfowler.com/articles/injection.html)
