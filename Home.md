@@ -36,7 +36,7 @@ Usage:
   commonPersonContainer.RegisterType<ServiceDataRepository>();
   var sql = new SqlDataRepository();
   var srv1 = (ServiceDataRepository)commonPersonContainer.CreateInstance(
-    "UnitTests.TestSet14.ServiceDataRepository(UnitTests.TestSet14.SqlDataRepository)", sql);
+    "some.ns.ServiceDataRepository(some.ns.SqlDataRepository)", sql);
 ```
 
 ### Load simple types (not attributes specified)
