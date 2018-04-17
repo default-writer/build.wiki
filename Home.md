@@ -31,22 +31,22 @@ Constructor injection uses type resolution to resolve devendencies
 
 Usage:
 ```c#
-        var commonPersonContainer = new Container();
-        commonPersonContainer.RegisterType<SqlDataRepository>();
-        commonPersonContainer.RegisterType<ServiceDataRepository>();
-        var sql = new SqlDataRepository();
-        var srv1 = (ServiceDataRepository)commonPersonContainer.CreateInstance(
-            "UnitTests.TestSet14.ServiceDataRepository(UnitTests.TestSet14.SqlDataRepository)", sql);
+  var commonPersonContainer = new Container();
+  commonPersonContainer.RegisterType<SqlDataRepository>();
+  commonPersonContainer.RegisterType<ServiceDataRepository>();
+  var sql = new SqlDataRepository();
+  var srv1 = (ServiceDataRepository)commonPersonContainer.CreateInstance(
+    "UnitTests.TestSet14.ServiceDataRepository(UnitTests.TestSet14.SqlDataRepository)", sql);
 ```
 
 ### Load simple types (not attributes specified)
 
 Usage:
 ```c#
-        IContainer commonPersonContainer = new Container();
-        commonPersonContainer.RegisterType<SqlDataRepository>();
-        commonPersonContainer.RegisterType<ServiceDataRepository>();
-        var srv1 = commonPersonContainer.CreateInstance<ServiceDataRepository>();
+  IContainer commonPersonContainer = new Container();
+  commonPersonContainer.RegisterType<SqlDataRepository>();
+  commonPersonContainer.RegisterType<ServiceDataRepository>();
+  var srv1 = commonPersonContainer.CreateInstance<ServiceDataRepository>();
 ```
 
 ### Load of external assembly type
