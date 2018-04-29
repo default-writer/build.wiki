@@ -8,6 +8,7 @@ Welcome to the build wiki!
 
 ## Latest changes (experimental tag)
 
+* Parameterles default constructor instantiation with parameters injection
 * Elimination of overlapped attribute specificators (removes violation of the SOLID principles)
 * Circular references detection phase moved to type registration rather instantiation
 * Automatic type resolution for all supported types if used in type instantiation
