@@ -22,13 +22,13 @@ Welcome to the build wiki!
 * External assembly types
 
 # Goal
-* The goal of development of this framework is to build automation of complex types.
-* Build can use declarative approach to define dependencies between types and their requirememts.
-* Constructor injection uses type resolution to resolve devendencies
+The goal of development of this framework is to build automation of complex types.
+Build can use declarative approach to define dependencies between types and their requirememts.
+Constructor injection uses type resolution to resolve devendencies
 
-## Examples
+# Examples
 
-### Create instance with parameters
+## Create instance with parameters
 
 Usage:
 ```c#
@@ -40,7 +40,7 @@ Usage:
     "some.ns.ServiceDataRepository(some.ns.SqlDataRepository)", sql);
 ```
 
-### Load simple types (not attributes specified)
+## Load simple types (not attributes specified)
 
 Usage:
 ```c#
@@ -50,7 +50,7 @@ Usage:
   var srv1 = commonPersonContainer.CreateInstance<ServiceDataRepository>();
 ```
 
-### Load of external assembly type
+## Load of external assembly type
 
 [Load type using interface](https://github.com/hack2root/build/blob/master/Examples/AssemblyLoader/Program.cs)
 
