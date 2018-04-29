@@ -21,11 +21,10 @@ Welcome to the build wiki!
 * Type aliases
 * External assembly types
 
-The goal of development of this framework is to build automation of complex types.
-
-Build can use declarative approach to define dependencies between types and their requirememts.
-
-Constructor injection uses type resolution to resolve devendencies
+# Goal
+* The goal of development of this framework is to build automation of complex types.
+* Build can use declarative approach to define dependencies between types and their requirememts.
+* Constructor injection uses type resolution to resolve devendencies
 
 ## Examples
 
