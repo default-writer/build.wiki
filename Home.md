@@ -1,13 +1,11 @@
 Welcome to the build wiki!
 
 # Docs
-
 * [Home page](https://hack2root.github.com/build)
 
 # .NET Core 2.1 Dependency Injection framework
 
-## Latest changes (experimental tag)
-
+## Latest changes
 * Parameterles default constructor instantiation with parameters injection
 * Elimination of overlapped attribute specificators (removes violation of the SOLID principles)
 * Circular references detection phase moved to type registration rather instantiation
@@ -15,7 +13,6 @@ Welcome to the build wiki!
 * Pure type instantiation as descriptive string with particular constructor and passing corresponding parameters
 
 ## Features
-
 * Declarative metadata attribute driven initialization
 * Lazy type resolution and initialization (supports pure dependency decoupling anti-pattern)
 * Circular references detection
