@@ -1,5 +1,9 @@
 Welcome to the build wiki!
 
+# Docs
+
+* [Home page](https://hack2root.github.com/build)
+
 # .NET Core 2.1 Dependency Injection framework
 
 ## Latest changes (experimental tag)
