@@ -22,7 +22,7 @@ Welcome to the build wiki!
 * External assembly types
 
 # Goal
-The goal of development of this framework is to build automation of complex types. **Build** can use declarative approach to define dependencies between types and their requirememts. Constructor injection uses type resolution to resolve type devendencies
+The goal of development of this framework is to build automation of complex types. [Build](https://hack2root.github.com/build) can use declarative approach to define dependencies between types and their requirememts. Constructor injection uses type resolution to resolve type devendencies
 
 # Examples
 
