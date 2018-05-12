@@ -6,6 +6,7 @@ Welcome to the build wiki!
 # .NET Core 2.1 Dependency Injection framework
 
 ## Latest changes
+* Automatic type resolution (type dependency resoution)
 * Parameterless default constructor instantiation with parameters injection
 * Elimination of overlapped attribute specificators (removes violation of the SOLID principles)
 * Circular references detection phase moved to type registration rather instantiation
