@@ -1,9 +1,15 @@
 Welcome to the build wiki!
 
-# Docs
+# Web
+
 * [Home page](https://hack2root.github.com/build)
 
 # .NET Core 2.1 Dependency Injection framework
+
+[![CircleCI](https://img.shields.io/circleci/project/github/hack2root/build.svg)](https://circleci.com/gh/hack2root/build)
+[![Travis](https://img.shields.io/travis/hack2root/build/master.svg)](https://travis-ci.org/hack2root/build)
+[![NuGet](https://img.shields.io/nuget/v/dependency_injection_build.svg)](https://www.nuget.org/packages/dependency_injection_build)
+[![NuGet](https://img.shields.io/nuget/dt/dependency_injection_build.svg)](https://www.nuget.org/packages/dependency_injection_build)
 
 ## Latest changes
 * Automatic type resolution (type dependency resoution)
