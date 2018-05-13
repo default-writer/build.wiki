@@ -12,7 +12,7 @@ Welcome to the build wiki!
 [![NuGet](https://img.shields.io/nuget/dt/dependency_injection_build.svg)](https://www.nuget.org/packages/dependency_injection_build)
 
 ## Latest changes
-* Removed public type attribute requirement
+* Removed public type specificator requirement
 * Automatic type resolution (type dependency resoution)
 * Parameterless default constructor instantiation with parameters injection
 * Elimination of overlapped attribute specificators (removes violation of the SOLID principles)
