@@ -2,7 +2,7 @@ Welcome to the build wiki!
 
 # Web
 
-[build](https://hack2root.github.com/build)
+[build](https://build.experimentalcommunity.org)
 
 # .NET Core 2.1 Dependency Injection framework
 
