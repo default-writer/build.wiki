@@ -23,6 +23,10 @@ Welcome to the build wiki!
 [gitlab](https://gitlab.com/hack2root/build)
 
 ## Latest changes
+* Automatic parameters cleanup
+* Registered ValueType instantiation
+* RuntimeAliasedTypes,RuntimeNonAliasedTypes,RuntimeTypes & RuntimeTypeAliases properties
+* Reset() function
 * Removed public type specificator requirement
 * Automatic type resolution (type dependency resoution)
 * Parameterless default constructor instantiation with parameters injection
