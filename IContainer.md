@@ -8,32 +8,12 @@ Link: [https://github.com/hack2root/build/blob/master/Build/IContainer.cs](https
 
 #### IEnumerable<string> RuntimeAliasedTypes { get; }
 
-Returns list of registered types with type aliases. Will return list of types if constructor for each type has type alias. Type alias is text labeled dependency attribute. **[Dependency("Ho ho ho")]**
+Returns list of registered types with type aliases. Will return list of types if constructor for each type has type alias. Type alias is text labeled dependency attribute.
 
 ```
 [
     Build.Tests.TestSet3.SqlDataRepository()
 ]
-```
-
-```c#
-public class SqlDataRepository : IPersonRepository
-{
-    [Dependency("Ho ho ho")]
-    public SqlDataRepository()
-    {
-    }
-    ...
-}
-```
-
-```c#
-var container = new Container();
-container.RegisterType<SqlDataRepository>();
-container.RegisterType<ServiceDataRepository>();
-var instances = container.RuntimeAliasedTypes
-    .Select(p => container.CreateInstance(p, default(int)));
-Assert.True(instances.All(p => p != null));
 ```
 
 #### IEnumerable<string> RuntimeNonAliasedTypes { get; }
@@ -48,15 +28,15 @@ Returns list of registered non-aliased types. Will return list of types if const
 ]
 ```
 
-```c#
-var container = new Container();
-container.RegisterType<SqlDataRepository>();
-container.RegisterType<ServiceDataRepository>();
-var instances = container.RuntimeNonAliasedTypes
-    .Select(p => container.CreateInstance(p));
-```
-
 #### IEnumerable<string> RuntimeTypeAliases { get; }
+
+Returns list of registered type aliases. Will return list of type aliases if constructor for each type has type alias. Type alias is text labeled dependency attribute.
+
+```
+[
+    Ho ho ho()
+]
+```
 
 #### IEnumerable<string> RuntimeTypes { get; }
 
