@@ -40,6 +40,17 @@ Returns list of registered type aliases. Will return list of type aliases if con
 
 #### IEnumerable<string> RuntimeTypes { get; }
 
+Returns list of registered types. Will return list of types, aliased and non-aliased
+
+```
+[
+    Build.Tests.TestSet3.SqlDataRepository(),
+    System.Int32(),
+    Build.Tests.TestSet3.SqlDataRepository(System.Int32),
+    Build.Tests.TestSet3.ServiceDataRepository(Build.Tests.TestSet3.IPersonRepository)
+]
+```
+
 ## Example
 
 Link: [https://github.com/hack2root/build/blob/master/Build.Tests/tests/UnitTest3.cs](https://github.com/hack2root/build/blob/master/Build.Tests/tests/UnitTest3.cs)
