@@ -1,24 +1,26 @@
 # [API](https://github.com/hack2root/build/wiki/API) 
 
-# IContainer
+## IContainer
 
 Link: [https://github.com/hack2root/build/blob/master/Build/IContainer.cs](https://github.com/hack2root/build/blob/master/Build/IContainer.cs)
 
-## Properties
+### Properties
 
-### IEnumerable<string> RuntimeAliasedTypes { get; }
+#### IEnumerable<string> RuntimeAliasedTypes { get; }
 
 Returns list of registered types with type aliases.
 Will return ```Build.Tests.TestSet3.SqlDataRepository()``` if type constructor has type alias.
 Type alias is text in Dependency attribute **[Dependency("Ho ho ho")]**
 
-```
-    public class SqlDataRepository : IPersonRepository
+```c#
+public class SqlDataRepository : IPersonRepository
+{
+    [Dependency("Ho ho ho")]
+    public SqlDataRepository()
     {
-        [Dependency("Ho ho ho")]
-        public SqlDataRepository()
-        {
-        }
+    }
+    ...
+}
 ```
 
 ```c#
@@ -29,16 +31,15 @@ var instances = container.RuntimeAliasedTypes.Select(p => container.CreateInstan
 Assert.True(instances.All(p => p != null));
 ```
 
-### IEnumerable<string> RuntimeNonAliasedTypes { get; }
+#### IEnumerable<string> RuntimeNonAliasedTypes { get; }
 
-### IEnumerable<string> RuntimeTypeAliases { get; }
+#### IEnumerable<string> RuntimeTypeAliases { get; }
 
-### IEnumerable<string> RuntimeTypes { get; }
+#### IEnumerable<string> RuntimeTypes { get; }
 
-# Example
+## Example
 
 Link: [https://github.com/hack2root/build/blob/master/Build.Tests/tests/UnitTest3.cs](https://github.com/hack2root/build/blob/master/Build.Tests/tests/UnitTest3.cs)
-
 
 ```c#
 namespace Build.Tests.TestSet3
