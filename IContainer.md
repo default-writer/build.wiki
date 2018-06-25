@@ -27,7 +27,8 @@ public class SqlDataRepository : IPersonRepository
 var container = new Container();
 container.RegisterType<SqlDataRepository>();
 container.RegisterType<ServiceDataRepository>();
-var instances = container.RuntimeAliasedTypes.Select(p => container.CreateInstance(p, default(int)));
+var instances = container.RuntimeAliasedTypes
+    .Select(p => container.CreateInstance(p, default(int)));
 Assert.True(instances.All(p => p != null));
 ```
 
