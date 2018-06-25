@@ -8,25 +8,25 @@ Link: [https://github.com/hack2root/build/blob/master/Build/IContainer.cs](https
 
 ### IEnumerable<string> RuntimeAliasedTypes { get; }
 
-Returns list of registered types with type aliases
-
-`Build.Tests.TestSet3.SqlDataRepository()`
+Returns list of registered types with type aliases.
+Will return ```Build.Tests.TestSet3.SqlDataRepository()``` if type constructor has type alias.
+Type alias is text in Dependency attribute **[Dependency("Ho ho ho")]**
 
 ```
     public class SqlDataRepository : IPersonRepository
     {
-        **[Dependency("Ho ho ho")]**
+        [Dependency("Ho ho ho")]
         public SqlDataRepository()
         {
         }
 ```
 
 ```c#
-            var container = new Container();
-            container.RegisterType<SqlDataRepository>();
-            container.RegisterType<ServiceDataRepository>();
-            var instances = container.RuntimeAliasedTypes.Select(p => container.CreateInstance(p, default(int)));
-            Assert.True(instances.All(p => p != null));
+var container = new Container();
+container.RegisterType<SqlDataRepository>();
+container.RegisterType<ServiceDataRepository>();
+var instances = container.RuntimeAliasedTypes.Select(p => container.CreateInstance(p, default(int)));
+Assert.True(instances.All(p => p != null));
 ```
 
 ### IEnumerable<string> RuntimeNonAliasedTypes { get; }
