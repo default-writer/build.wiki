@@ -8,9 +8,7 @@ Link: [https://github.com/hack2root/build/blob/master/Build/IContainer.cs](https
 
 #### IEnumerable<string> RuntimeAliasedTypes { get; }
 
-Returns list of registered types with type aliases.
-Will return ```Build.Tests.TestSet3.SqlDataRepository()``` if type constructor has type alias.
-Type alias is text in Dependency attribute **[Dependency("Ho ho ho")]**
+Returns list of registered types with type aliases. Will return ```Build.Tests.TestSet3.SqlDataRepository()``` if type constructor has type alias. Type alias is text `Ho ho ho` in attribute **[Dependency("Ho ho ho")]**
 
 ```c#
 public class SqlDataRepository : IPersonRepository
